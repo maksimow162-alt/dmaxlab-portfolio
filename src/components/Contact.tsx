@@ -184,7 +184,14 @@ export default function Contact() {
                     </>
                   )}
                 </button>
-
+                <a
+  href="/privacy-policy/"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="text-center text-xs text-graphite-400 underline underline-offset-4 transition hover:text-white"
+>
+  Политика конфиденциальности
+</a>
                 {status === 'success' && (
                   <p role="status" className="text-center text-sm text-green-400">
                     Заявка отправлена. Спасибо за обращение!

@@ -7,38 +7,50 @@ type FormStatus = 'idle' | 'sending' | 'success' | 'error';
 export default function Contact() {
   const [status, setStatus] = useState<FormStatus>('idle');
 
-  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  
+async function handleSubmit(event: FormEvent<HTMLFormElement>) {
   event.preventDefault();
-  setStatus('sending');
 
   const form = event.currentTarget;
   const formData = new FormData(form);
   const data = Object.fromEntries(formData.entries());
 
+  setStatus('sending');
+
   try {
     const response = await fetch(
-      'https://formsubmit.co/ajax/DmaxLab@yandex.ru',
+      'https://api.web3forms.com/submit',
       {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
           Accept: 'application/json',
         },
-        body: JSON.stringify(data),
+        body: JSON.stringify({
+          ...data,
+          access_key: 'cbf88dc2-1e4e-4be0-80ec-d944fc2e0d0b',
+          subject: 'Новая заявка с сайта DmaxLab',
+        }),
       }
     );
 
     const result = await response.json();
 
-    if (!response.ok || result.success !== 'true') {
-      throw new Error(result.message || 'Ошибка отправки');
+    if (!response.ok || result.success !== true) {
+      throw new Error(
+        result.message ||
+        result.body?.message ||
+        'Ошибка отправки'
+      );
     }
 
     setStatus('success');
     form.reset();
+
   } catch (error) {
-    console.error('Ошибка FormSubmit:', error);
+    console.error('Ошибка Web3Forms:', error);
     setStatus('error');
+
   }
 }
 
@@ -99,27 +111,14 @@ export default function Contact() {
                 onSubmit={handleSubmit}
                 className="flex w-full flex-col gap-5"
               >
-                <input
-                  type="hidden"
-                  name="_subject"
-                  value="Новая заявка с сайта DmaxLab"
-                />
-
-                <input
-                  type="hidden"
-                  name="_template"
-                  value="table"
-                />
-
-                <input
-                  type="text"
-                  name="_honey"
-                  tabIndex={-1}
-                  autoComplete="off"
-                  aria-hidden="true"
-                  className="hidden"
-                />
-
+               <input
+                type="checkbox"
+                name="botcheck"
+                tabIndex={-1}
+                aria-hidden="true"
+                className="hidden"
+                style={{ display: 'none' }}
+              />
                 <label className="flex flex-col gap-2 text-sm font-medium text-graphite-200">
                   <span className="flex items-center gap-2">
                     <User className="h-4 w-4 text-azure-400" />

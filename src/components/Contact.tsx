@@ -204,10 +204,6 @@ async function handleSubmit(event: FormEvent<HTMLFormElement>) {
                 )}
               </form>
 
-              <p className="text-center text-xs leading-relaxed text-graphite-400">
-                Тестовая форма. Не отправляйте реальные персональные данные
-                до завершения настройки и проверки политики конфиденциальности.
-              </p>
             </div>
           </div>
         </Reveal>

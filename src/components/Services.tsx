@@ -48,7 +48,7 @@ export default function Services() {
 
         <Reveal delay={120}>
           <div className="glass-card mt-6 p-8 sm:p-10">
-            <h3 className="text-xl font-bold">Что входит в каждый проект</h3>
+           <h3 className="text-xl font-bold">Что учитываем при веб-разработке</h3>
             <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
               {baseDeliverables.map((item) => (
                 <div key={item.title} className="flex flex-col gap-3">

@@ -83,21 +83,34 @@ async function handleSubmit(event: FormEvent<HTMLFormElement>) {
                 Расскажите о своей задаче или идее. Вместе найдём подходящее
                 цифровое решение для вашего бизнеса.
               </p>
+           
+<div className="mt-2 flex flex-col gap-3 sm:flex-row">
+  <a
+    href="https://t.me/DmaxLab"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Написать DmaxLab в Telegram"
+    className="inline-flex items-center justify-center gap-3 rounded-full bg-azure-500 px-8 py-4 text-base font-semibold text-white shadow-lg shadow-azure-500/25 transition-all duration-300 hover:-translate-y-1 hover:bg-azure-400"
+  >
+    <Send className="h-5 w-5" />
+    Написать в Telegram
+  </a>
 
-              <a
-                href="https://t.me/DmaxLab"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Написать DmaxLab в Telegram"
-                className="mt-2 inline-flex items-center justify-center gap-3 rounded-full bg-azure-500 px-8 py-4 text-base font-semibold text-white shadow-lg shadow-azure-500/25 transition-all duration-300 hover:-translate-y-1 hover:bg-azure-400"
-              >
-                <Send className="h-5 w-5" />
-                Написать в Telegram
-              </a>
+  <a
+    href="https://max.ru/u/f9LHodD0cOJegYRrYk6Hz8u9p6cfcxLzntROFODhU-GUzx9SGqnQwF8YeEQ"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Написать DmaxLab в MAX"
+    className="inline-flex items-center justify-center gap-3 rounded-full border border-white/15 bg-white/[0.05] px-8 py-4 text-base font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-white/10"
+  >
+    <MessageSquare className="h-5 w-5" />
+    Написать в MAX
+  </a>
+</div>
 
-              <span className="text-sm text-graphite-400">
-                @DmaxLab
-              </span>
+<span className="text-sm text-graphite-400">
+  @DmaxLab
+</span>
 
               <div className="my-5 flex w-full items-center gap-4">
                 <span className="h-px flex-1 bg-white/10" />

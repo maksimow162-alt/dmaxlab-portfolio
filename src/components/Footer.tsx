@@ -38,7 +38,14 @@ export default function Footer() {
             ))}
           </ul>
         </nav>
-
+        <div className="mt-4 text-center">
+  <a
+    href="/privacy-policy/"
+    className="text-xs text-graphite-400 hover:text-white transition-colors"
+  >
+    Политика конфиденциальности
+  </a>
+</div>
         <p className="text-xs text-graphite-500">
           © {new Date().getFullYear()} DmaxLab. Демонстрационные проекты.
         </p>

@@ -167,7 +167,22 @@ export const portfolioProjects: PortfolioProject[] = [
     description:
       'Цифровой продукт для клининговой компании. Продумали структуру услуг, визуальную систему и удобный сценарий взаимодействия с потенциальными клиентами.',
     tags: ['Web-разработка', 'UX-проектирование', 'Лендинг'],
-    accent: 'violet',
+       accent: 'violet',
+  },
+  {
+    name: 'DmaxLab CRM',
+    url: 'https://maksimow162-alt.github.io/dmaxlab-crm-demo/',
+    preview: {
+      src: `${import.meta.env.BASE_URL}previews/crm-demo-preview.jpg`,
+      alt: 'Интерфейс CRM DmaxLab для управления заявками клиентов',
+      width: 1200,
+      height: 630,
+    },
+    niche: 'CRM и автоматизация',
+    description:
+      'Интерактивная демонстрация CRM-системы для управления клиентскими заявками. Реализованы создание, редактирование, поиск, изменение статусов и удаление заявок.',
+    tags: ['CRM', 'Управление заявками', 'Автоматизация'],
+    accent: 'blue',
   },
 ];
 

@@ -4,7 +4,6 @@ import {
   Bot,
   Workflow,
   Sparkles,
-  Send,
 } from 'lucide-react';
 import Reveal from '@/components/Reveal';
 
@@ -89,34 +88,6 @@ export default function Hero() {
                 Обсудить проект
               </a>
             </div>
-          </Reveal>
-
-          <Reveal delay={500}>
-            <a
-              href="https://t.me/DmaxLab_Official"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Открыть официальный Telegram-канал DmaxLab"
-              className="group flex w-full max-w-md items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-4 transition-all duration-300 hover:-translate-y-1
-
-
-hover:border-azure-400/40 hover:bg-white/[0.07]"
-            >
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-azure-500/15 text-azure-400 transition-colors group-hover:bg-azure-500/25">
-                <Send className="h-5 w-5" />
-              </span>
-
-              <span className="flex flex-1 flex-col gap-1">
-                <span className="text-sm font-semibold text-white">
-                  DmaxLab | Official
-                </span>
-                <span className="text-xs text-graphite-400">
-                  Проекты, разработки и новости студии
-                </span>
-              </span>
-
-              <ArrowRight className="h-5 w-5 shrink-0 text-graphite-400 transition-all duration-300 group-hover:translate-x-1 group-hover:text-azure-400" />
-            </a>
           </Reveal>
         </div>
 

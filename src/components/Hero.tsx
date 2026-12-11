@@ -8,9 +8,9 @@ import {
 import Reveal from '@/components/Reveal';
 
 const directions = [
-  { icon: Code2, title: 'Веб-разработка' },
+  { icon: Workflow, title: 'Автоматизация бизнеса' },
   { icon: Bot, title: 'AI и Telegram-боты' },
-  { icon: Workflow, title: 'Автоматизация' },
+  { icon: Code2, title: 'Веб-разработка' },
 ];
 
 export default function Hero() {
@@ -41,27 +41,27 @@ export default function Hero() {
             <div className="flex items-center gap-2 rounded-full border border-azure-500/25 bg-azure-500/10 px-4 py-2">
               <Sparkles className="h-4 w-4 text-azure-400" />
               <span className="text-xs font-semibold tracking-wide text-azure-300 sm:text-sm">
-                ЦИФРОВАЯ РАЗРАБОТКА И ТЕХНОЛОГИИ
+                АВТОМАТИЗАЦИЯ БИЗНЕСА И AI-РЕШЕНИЯ
               </span>
             </div>
           </Reveal>
 
           <Reveal delay={180}>
             <h1 className="text-4xl font-extrabold leading-[1.12] tracking-tight sm:text-5xl md:text-6xl lg:text-[4.25rem]">
-              Создаём цифровые продукты.
-              {' '}
+             Автоматизируем бизнес.
+            {' '}
               <span className="text-gradient">
-                Автоматизируем бизнес.
+              Создаём цифровые продукты.
               </span>
             </h1>
           </Reveal>
 
           <Reveal delay={260}>
             <p className="max-w-xl text-base leading-relaxed text-graphite-300 sm:text-lg">
-              Разрабатываем сайты, веб-приложения, AI-решения и системы
-              автоматизации. Превращаем идеи в работающие цифровые продукты,
-              которые помогают бизнесу развиваться.
-            </p>
+              Помогаем автоматизировать бизнес-процессы, внедряем CRM и интеграции,
+              разрабатываем AI-решения. Создаём Telegram-ботов, веб-приложения
+              и сайты, которые помогают бизнесу развиваться.
+          </p>
           </Reveal>
 
           <Reveal delay={340}>

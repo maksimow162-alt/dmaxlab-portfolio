@@ -97,6 +97,15 @@ async function handleSubmit(event: FormEvent<HTMLFormElement>) {
   </a>
 
   <a
+    href="mailto:DmaxLab@yandex.ru?subject=Обсуждение%20проекта%20DmaxLab"
+    aria-label="Написать на почту DmaxLab"
+    className="inline-flex items-center justify-center gap-3 rounded-full border border-white/15 bg-white/[0.05] px-8 py-4 text-base font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-white/10"
+  >
+    <Mail className="h-5 w-5" />
+    Написать на почту
+  </a>
+
+  <a
     href="https://max.ru/u/f9LHodD0cOJegYRrYk6Hz8u9p6cfcxLzntROFODhU-GUzx9SGqnQwF8YeEQ"
     target="_blank"
     rel="noopener noreferrer"
@@ -108,9 +117,12 @@ async function handleSubmit(event: FormEvent<HTMLFormElement>) {
   </a>
 </div>
 
-<span className="text-sm text-graphite-400">
-  @DmaxLab
-</span>
+<a
+  href="mailto:DmaxLab@yandex.ru"
+  className="text-sm text-graphite-400 transition-colors hover:text-white"
+>
+  DmaxLab@yandex.ru
+</a>
 
               <div className="my-5 flex w-full items-center gap-4">
                 <span className="h-px flex-1 bg-white/10" />
